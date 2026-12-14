@@ -271,8 +271,6 @@ The supplied project material includes:
 - **Project report (PDF):** System overview, scope, stakeholders, requirements, user stories, backlogs, Scrum plan, team responsibilities, and Jira workflow screenshots.
 - **Requirements worksheet (DOCX):** Functional requirements, non-functional requirements, and user stories.
 
-> **File check before publishing:** The ZIP also contains a Draw.io file named `Pizza_Delivery_System.drawio`. Its entities are Customer, Pizza, Order, Delivery, Payment, and Employee, so it appears to belong to a different Pizza Delivery project. It is not used in this ETMS README. Keep it out of this repository unless you replace it with the correct ETMS diagram.
-
 ## 🚀 Future Improvements
 
 Possible next steps for turning the requirements plan into a working product:
